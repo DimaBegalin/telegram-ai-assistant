@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Databases
+chat.db
+chroma_db/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
